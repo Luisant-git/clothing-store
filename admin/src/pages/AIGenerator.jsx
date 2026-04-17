@@ -6,7 +6,7 @@ const ASSETS = {
   model: '/model_result.png'
 };
 
-const HF_TOKEN = process.env.HF_TOKEN;
+const HF_TOKEN = import.meta.env.VITE_HF_TOKEN;
 const hf = new HfInference(HF_TOKEN);
 
 export default function AIGenerator({ selectedProduct, setProducts, products, setSelectedProduct, setTab }) {
